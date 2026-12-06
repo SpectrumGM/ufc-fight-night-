@@ -20,3 +20,6 @@
 | 13 | Bruno Gustavo da Silva | Jafel Filho | 37.3% | 40.9% | 39.8% | 38.4% | **39.1%** |
 
 <sub>Predictions represent the estimated probability of victory for the first fighter. Model outputs are probabilistic estimates, not guarantees.</sub>
+
+
+score: 9/13
