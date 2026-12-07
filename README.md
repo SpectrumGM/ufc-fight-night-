@@ -22,4 +22,12 @@
 <sub>Predictions represent the estimated probability of victory for the first fighter. Model outputs are probabilistic estimates, not guarantees.</sub>
 
 
-score: 9/13
+score: 10/13
+accuracy: 10/13
+precision: 7/9
+recall: 7/8
+
+true negative - 3
+false negative - 1
+true positive - 7 
+false positive - 2
