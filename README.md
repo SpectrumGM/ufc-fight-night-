@@ -22,6 +22,8 @@
 <sub>Predictions represent the estimated probability of victory for the first fighter. Model outputs are probabilistic estimates, not guarantees.</sub>
 
 
+## UFC Fight Results
+
 score: 10/13
 accuracy: 10/13
 precision: 7/9
