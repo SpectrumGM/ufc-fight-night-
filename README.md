@@ -25,11 +25,17 @@
 ## UFC Fight Results
 
 score: 10/13
+
 accuracy: 10/13
+
 precision: 7/9
+
 recall: 7/8
 
 true negative - 3
+
 false negative - 1
+
 true positive - 7 
+
 false positive - 2
