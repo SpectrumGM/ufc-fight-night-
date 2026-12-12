@@ -46,3 +46,5 @@ false positive - 2
 
 ## UFC Fight Predictions 335 (next)
 tomorrow 
+Pavlovich vs Pereira
+Charles vs Diego 
