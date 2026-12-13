@@ -50,5 +50,5 @@ Pavlovich vs Pereira
 
 Charles vs Diego 
 
-сегодня бой 
+сегодня бой закочен уже 
 
